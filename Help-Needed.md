@@ -1,6 +1,6 @@
 ###Short Term
 * Strip off MySQL from bootstrap.sh 
-* bootstrap.sh add DynamoDB https://gist.github.com/jamesonjlee/11271979 and https://gist.github.com/vedit/ec8b9b16d403a0dd410791ad62ad48ef
+* ~bootstrap.sh add DynamoDB https://gist.github.com/jamesonjlee/11271979 and https://gist.github.com/vedit/ec8b9b16d403a0dd410791ad62ad48ef~
 * wireframes (balsamiq or handsketches) with https://github.com/designmodo/Flat-UI (inspiration: http://themes.getbootstrap.com/products/application)
 
 ###Longer Term
