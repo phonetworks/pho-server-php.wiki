@@ -10,5 +10,5 @@
 * Facebook Groups import
 * Wordpress bridge!?
 * More import tools
-* Example implementations e.g. github etc.
+* Example implementations e.g. github, linkedin, dribbble, nextdoor etc.
 * GROU.PS import tool
