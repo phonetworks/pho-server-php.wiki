@@ -11,3 +11,4 @@
 * Wordpress bridge!?
 * More import tools
 * Example implementations e.g. github etc.
+* GROU.PS import tool
