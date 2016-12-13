@@ -2,6 +2,7 @@
 * ~~bootstrap.sh add DynamoDB https://gist.github.com/jamesonjlee/11271979 and https://gist.github.com/vedit/ec8b9b16d403a0dd410791ad62ad48ef~~
 * wireframes (balsamiq or handsketches) with https://github.com/designmodo/Flat-UI (inspiration: http://themes.getbootstrap.com/products/application)
 * Strip off MySQL from bootstrap.sh and src/
+* Should all views and controllers be on the homepage (access can be restricted via .htaccess)
 
 ###Longer Term
 * Unit tests
