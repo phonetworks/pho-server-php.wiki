@@ -15,6 +15,8 @@
 * GROU.PS import tool
 * Extend https://packagist.org/packages/kettle/dynamodb-orm with dynamodb support
 * Documentation to move into jekyll format: https://github.com/ParsePlatform/docs/
+* GymGroups to become a case-study
 
 ###Very Long Term
 * Modules; map -- http://leafletjs.com/
+* kontextful? lovebucks?
