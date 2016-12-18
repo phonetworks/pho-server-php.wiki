@@ -17,3 +17,5 @@ also Notifications
         status_header( 200 );
         $wp_query->is_404=false;
     }
+
+http://wordpress.stackexchange.com/questions/1876/are-there-any-hooks-that-alter-the-404-logic
