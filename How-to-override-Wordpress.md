@@ -20,7 +20,13 @@ also Notifications
 
 http://wordpress.stackexchange.com/questions/1876/are-there-any-hooks-that-alter-the-404-logic
 
-[Wordpress Templates](https://github.com/taniarascia/startwordpress)
+Useful Links
+-----
+
+* [Wordpress Templates](https://github.com/taniarascia/startwordpress)
+* [Wordpress Plugins](https://premium.wpmudev.org/blog/wordpress-plugin-development-guide)
+
+
 
 Filters & Actions
 --------------------
