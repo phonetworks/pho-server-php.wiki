@@ -78,7 +78,7 @@ Creating a plugin settings page
     function my_plugin_settings_page() { /* .... */ }
 
 
-add_menu_page parameters:
+add_menu_page parameters:  
 1. Page title – used in the title tag of the page (shown in the browser bar) when it is displayed.
 2. Menu title – used in the menu on the left.
 3. Capability – the user level allowed to access the page.
