@@ -22,7 +22,8 @@ http://wordpress.stackexchange.com/questions/1876/are-there-any-hooks-that-alter
 
 [Wordpress Templates](https://github.com/taniarascia/startwordpress)
 
-Filters & Hooks
+Filters & Actions
+--------------------
 
 Filters: code side:  (https://core.trac.wordpress.org/browser/tags/4.5.3/src/wp-includes/comment-template.php)
 --> see apply filters at the end!
@@ -39,4 +40,13 @@ Filters: code side:  (https://core.trac.wordpress.org/browser/tags/4.5.3/src/wp-
             $return = "<a href='$url' rel='external nofollow' class='url'>$author</a>";
     
         return apply_filters( 'get_comment_author_link', $return, $author, $comment->comment_ID );
+    }
+
+
+Actions Reference: https://codex.wordpress.org/Plugin_API/Action_Reference/  
+Sample Action:
+
+    add_action( 'send_headers', 'add_header_xua' );
+    function add_header_xua() {
+        header( 'X-UA-Compatible: IE=edge,chrome=1' );
     }
