@@ -76,3 +76,13 @@ Creating a plugin settings page
         add_menu_page('My Plugin Settings', 'Plugin Settings', 'administrator', 'my-plugin-settings', 'my_plugin_settings_page', 'dashicons-admin-generic');
     }
     function my_plugin_settings_page() { /* .... */ }
+
+
+add_menu_page parameters:
+1. Page title – used in the title tag of the page (shown in the browser bar) when it is displayed.
+2. Menu title – used in the menu on the left.
+3. Capability – the user level allowed to access the page.
+4. Menu slug – the slug used for the page in the URL.
+5. Function – the name of the function you will be using to output the content of the page.
+6. Icon – A url to an image or a Dashicons string.
+7. Position – The position of your item within the whole menu.
