@@ -24,7 +24,8 @@ http://wordpress.stackexchange.com/questions/1876/are-there-any-hooks-that-alter
 
 Filters & Hooks
 
-Filters: code side:
+Filters: code side:  (https://core.trac.wordpress.org/browser/tags/4.5.3/src/wp-includes/comment-template.php)
+
     function get_comment_author_link( $comment_ID = 0 ) {
      
         $comment = get_comment( $comment_ID );
