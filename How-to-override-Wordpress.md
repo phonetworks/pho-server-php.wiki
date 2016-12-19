@@ -117,3 +117,11 @@ The HTML inside my_plugin_settings_page function:
 
     </form>
     </div>
+
+
+i18n
+-------
+
+__ or _e (former to return, latter to echo)
+
+    <h2><?php _e( 'Staff Details', 'my-staff-plugin' ) ?></h2>
