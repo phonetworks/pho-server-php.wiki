@@ -19,3 +19,22 @@ also Notifications
     }
 
 http://wordpress.stackexchange.com/questions/1876/are-there-any-hooks-that-alter-the-404-logic
+
+[Wordpress Templates](https://github.com/taniarascia/startwordpress)
+
+Filters & Hooks
+
+Filters: code side:
+    function get_comment_author_link( $comment_ID = 0 ) {
+     
+        $comment = get_comment( $comment_ID );
+        $url     = get_comment_author_url( $comment );
+        $author  = get_comment_author( $comment );
+    
+        if ( empty( $url ) || 'http://' == $url )
+            $return = $author;
+        else
+            $return = "<a href='$url' rel='external nofollow' class='url'>$author</a>";
+    
+        return apply_filters( 'get_comment_author_link', $return, $author, $comment->comment_ID );
+    }
