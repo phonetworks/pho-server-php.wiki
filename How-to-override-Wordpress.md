@@ -50,3 +50,8 @@ Sample Action:
     function add_header_xua() {
         header( 'X-UA-Compatible: IE=edge,chrome=1' );
     }
+
+
+send_headers hook can be found at: wp-includes/class-wp.php
+
+at the end of the send_headers function: do_action_ref_array( 'send_headers', array( &$this ) );
